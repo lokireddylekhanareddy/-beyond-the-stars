@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyond The Stars ✦</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="universe">
+        <div class="aurora"></div>
+        <div class="stars" id="stars"></div>
+        <div class="shooting-star"></div>
+    </div>
+
+    <!-- PAGE 1: WELCOME -->
+    <section id="welcome" class="screen active">
+
+        <div class="moon">☾</div>
+
+        <p class="small-heading">A LITTLE UNIVERSE MADE FOR YOU</p>
+
+        <h1>Somewhere<br>
+            <span>Beyond The Stars</span>
+        </h1>
+
+        <p class="description">
+            There is something I have been wanting to tell you...
+        </p>
+
+        <button onclick="changeScreen('welcome','apology')">
+            Enter My Universe <span>✦</span>
+        </button>
+
+        <p class="bottom-text">Made with love, from your akka ♡</p>
+
+    </section>
+
+
+    <!-- PAGE 2: APOLOGY -->
+    <section id="apology" class="screen">
+
+        <div class="letter-card">
+
+            <p class="small-heading">A LETTER FROM YOUR AKKA</p>
+
+            <h1>I'm Sorry,<br><span>Thammudu.</span></h1>
+
+            <div class="divider">✦ ✧ ✦</div>
+
+            <div class="letter-content">
+
+                <p>
+                    Yeahhh, I know I have hurt you a lot.
+                    But I'm genuinely sorry for everything.
+                </p>
+
+                <p>
+                    On Tuesday, I came to K Block. I knew you were alone,
+                    but I didn't even message you because I was busy
+                    spending time with my friends.
+                </p>
+
+                <p>
+                    And when I went to the village, I couldn't text you
+                    because I was occupied with my sister's marriage
+                    for those three days.
+                </p>
+
+                <p>
+                    I know I should have made time for you.
+                    I don't want you to feel like you're not important
+                    to me. Because you really are.
+                </p>
+
+                <p>
+                    Maybe I couldn't explain things properly.
+                    Maybe I made you feel ignored.
+                    But that was never what I wanted.
+                </p>
+
+                <p class="highlight">
+                    I'm really, really sorry, Pandhi Kukka. 🥺
+                </p>
+
+                <p>
+                    No matter how much we fight, argue or annoy each other,
+                    you'll always be my little brother.
+                </p>
+
+                <p>
+                    Love you, Thammudu. ❤️
+                </p>
+
+            </div>
+
+            <button onclick="changeScreen('apology','universe')">
+                There's More For You <span>✦</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 3: LITTLE UNIVERSE -->
+    <section id="universe" class="screen">
+
+        <p class="small-heading">A WORLD OF OUR OWN</p>
+
+        <h1>Our Little <span>Universe</span></h1>
+
+        <p class="description">
+            Three little planets. Three little reminders.
+        </p>
+
+        <div class="planet-container">
+
+            <button class="planet planet-one"
+                onclick="showMessage(1)">
+                <span>✧</span>
+                <small>Planet One</small>
+            </button>
+
+            <button class="planet planet-two"
+                onclick="showMessage(2)">
+                <span>☾</span>
+                <small>Planet Two</small>
+            </button>
+
+            <button class="planet planet-three"
+                onclick="showMessage(3)">
+                <span>✦</span>
+                <small>Planet Three</small>
+            </button>
+
+        </div>
+
+        <div class="message-box">
+            <h2 id="planet-title">Choose a Planet</h2>
+            <p id="planet-message">
+                Click on any planet to discover a little message.
+            </p>
+        </div>
+
+        <button class="secondary-button" onclick="revealSecret()">
+            Find a Secret Message ✨
+        </button>
+
+        <div id="secret-message" class="secret-message">
+            <h2>One Little Secret...</h2>
+            <p>
+                You are annoying, irritating, sometimes impossible to handle...
+                BUT you are my favourite Pandhi Kukka. Don't forget that. 💜
+            </p>
+        </div>
+
+        <button onclick="changeScreen('universe','final')">
+            One Last Thing...
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 4: FINAL SURPRISE -->
+    <section id="final" class="screen">
+
+        <div class="final-stars">✦ ✧ ★ ✧ ✦</div>
+
+        <p class="small-heading">A PROMISE FROM YOUR AKKA</p>
+
+        <h1>You'll Always Be<br>
+            My Favourite<br>
+            <span>Pandhi Kukka!</span>
+        </h1>
+
+        <p class="final-message">
+            I might not express everything perfectly.
+            I might make mistakes sometimes.
+            But I hope you never doubt how much you mean to me.
+        </p>
+
+        <div class="big-heart">♡</div>
+
+        <h2>Love you, Thammudu!</h2>
+
+        <p class="bottom-text">
+            From your forever irritating akka. 💜
+        </p>
+
+        <button onclick="restartWebsite()">
+            Explore Again ↻
+        </button>
+
+    </section>
+
+</body>
+</html>
